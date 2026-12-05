@@ -1,0 +1,16 @@
+{
+  "admin": {
+    "password": "9046367f140923d0fbcb2c1d6c9162f53ad0c369ab37d997898fc6387278449b",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796229123.9935977
+  },
+  "rihan": {
+    "password": "9046367f140923d0fbcb2c1d6c9162f53ad0c369ab37d997898fc6387278449b",
+    "is_admin": true,
+    "credits": 9999999,
+    "guilds": [],
+    "created": 1796229124.0070844
+  }
+}
